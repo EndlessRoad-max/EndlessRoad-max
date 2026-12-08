@@ -23,8 +23,8 @@
 
 <!-- contributions:start -->
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/contributions-dark.svg?v=a5014910da97">
-  <img src="assets/contributions.svg?v=a5014910da97" alt="开源贡献：2 个 PR 已合并，参与 4 个仓库，3 个 PR 待合并" width="720">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/contributions-dark.svg?v=af9dcdb6a308">
+  <img src="assets/contributions.svg?v=af9dcdb6a308" alt="开源贡献：2 个 PR 已合并，参与 4 个仓库，3 个 PR 待合并" width="720">
 </picture>
 
 - [vercel-labs/skills #2768](https://github.com/vercel-labs/skills/pull/2768) — 已合并
